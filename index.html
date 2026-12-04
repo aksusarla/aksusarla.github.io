@@ -572,13 +572,15 @@ body{transition:background-color .4s,color .4s}
             <div class="step"><span class="label">Problem</span><p>The team had only a rough sense of how a solar project's cash flows behaved, and deals kept stalling. A single IRR at a single tariff said whether a deal worked, but not which combination of levers would make it work.</p></div>
             <div class="step"><span class="label">Approach</span>
               <ol class="phases">
-                <li><b>Model.</b> Studied 30+ financial models used in the market and built one robust 25-year cash-flow model that calculates project IRR.</li>
+                <li><b>Model.</b> Studied 30+ financial models used in the market and built one 25-year cash-flow model that calculates both project IRR and equity IRR, with a line-by-line CapEx build-up for solar and battery storage.</li>
+                <li><b>Debt.</b> Built a monthly debt schedule with drawdown tranches, moratorium, interest during construction, and three ways to repay: fixed principal, EMI, or a constant DSCR solved by the model.</li>
+                <li><b>Tax.</b> Added corporate tax, depreciation and salvage value, so returns are after tax, not just before it.</li>
                 <li><b>Sensitivity.</b> Added a tariff sensitivity layer that reports the key returns across a full range of tariffs.</li>
                 <li><b>Optimisation.</b> Defined realistic ranges for every major input and acceptable ranges for the outputs, then ran 1M+ scenarios to find the combinations that make a deal viable.</li>
                 <li><b>Impact.</b> After a project is accepted, measured how much each cost reduction or revenue gain moves the returns.</li>
               </ol>
             </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Excel</span><span>Python</span><span>25-year cash-flow model</span><span>Scenario optimisation</span></div></div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Excel</span><span>Python</span><span>25-year cash-flow model</span><span>Debt sizing &amp; DSCR</span><span>Scenario optimisation</span></div></div>
             <div class="step impact"><span class="label">Impact</span><span class="big">100<small>+ deals</small></span><p>run through the engine, each leaving business development with a clear negotiating range instead of a single number.</p></div>
           </div>
         </div>
