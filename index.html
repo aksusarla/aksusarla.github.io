@@ -593,13 +593,15 @@ body{transition:background-color .4s,color .4s}
             <div class="step"><span class="label">Problem</span><p>Every client uses power differently through the day, and every state sets its own storage rules. Size the plant too small and the evening goes uncovered. Size it too big and the client pays for power nobody uses. A rule of thumb could not answer how much solar and how much battery each deal actually needed.</p></div>
             <div class="step"><span class="label">Approach</span>
               <ol class="phases">
-                <li><b>Load profile.</b> Started from the client's own load profile to see when, and how much, power is actually needed across the day.</li>
-                <li><b>Solar.</b> Sized solar capacity to cover daytime demand and still produce enough extra to charge the battery.</li>
+                <li><b>Load data.</b> Took the client's block-level load data and rolled it up into an hourly profile for the full year, all 8,760 hours.</li>
+                <li><b>Generation.</b> Matched it against the solar generation profile of the client's state, hour by hour.</li>
                 <li><b>Storage.</b> Sized the battery to the goal of each deal: the state's minimum storage requirement (for example 10% for 4 hours in Tamil Nadu, or 5% for 2 hours in Rajasthan), or the client's demand across the whole day.</li>
+                <li><b>Capacity.</b> Sized the plant's AC capacity to the load's requirement, with enough solar to meet daytime demand and charge the battery.</li>
+                <li><b>Next.</b> Turning the sheet into a simple tool, so a new client only needs their load file to get a sizing.</li>
               </ol>
             </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Excel</span><span>Load profile analysis</span><span>Energy balance</span><span>State storage regulations</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">24<small> hours</small></span><p>of a client's demand covered at the top end, with each plant sized from real load data and state rules instead of a rule of thumb.</p></div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Google Sheets</span><span>8,760-hour load profiles</span><span>State solar generation data</span><span>State storage regulations</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">8,760<small> hours</small></span><p>of each client's real load modelled before sizing a plant, so solar and battery capacity come from data and state rules instead of a rule of thumb.</p></div>
           </div>
         </div>
       </article>
