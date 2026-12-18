@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Case study: product, research, content and go-to-market work at Land2grid, a renewables startup in Bengaluru.">
+<meta name="color-scheme" content="light dark">
+<title>Land2grid case study · Abhilash Susarla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap">
+<style>
+:root{
+  --bg:#ffffff;--fg:#0a0a0a;--muted:#6b6b6b;--faint:#a3a3a3;--ghost:#cfcfcf;--line:#e4e4e4;--line-strong:#0a0a0a;--chip:#f2f2f2;--accent:#1fa463;
+  --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --step-0:0.8125rem;--step-1:0.9375rem;--step-2:1.125rem;--step-3:1.5rem;--step-4:clamp(2rem,5vw,3.25rem);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#f5f5f5;--muted:#9a9a9a;--faint:#5c5c5c;--ghost:#333333;--line:#242424;--line-strong:#f5f5f5;--chip:#171717;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#9a9a9a;--faint:#5c5c5c;--ghost:#333333;--line:#242424;--line-strong:#f5f5f5;--chip:#171717;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:var(--step-1);line-height:1.6;font-feature-settings:"tnum" 1,"cv11" 1,"ss01" 1;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+::selection{background:var(--fg);color:var(--bg)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1180px;margin:0 auto;padding-inline:clamp(16px,4vw,40px);height:52px;display:flex;align-items:center;justify-content:space-between;font-size:var(--step-0)}
+.bar a{text-decoration:none;color:var(--muted);font-weight:500}
+.bar a:hover{color:var(--fg)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px}
+
+.hero{display:grid;grid-template-columns:120px 1fr;gap:24px;padding-block:64px 40px}
+.meta{font-size:var(--step-0);color:var(--muted)}
+h1{font-size:clamp(2.25rem,6vw,4.5rem);font-weight:900;letter-spacing:-0.06em;line-height:0.95;margin:0 0 24px;text-wrap:balance}
+h1 .g{color:var(--ghost)}
+.lede{font-size:var(--step-3);line-height:1.45;letter-spacing:-0.02em;max-width:62ch;margin:0 0 28px;font-weight:500;color:var(--muted);text-wrap:pretty}
+.lede b{color:var(--fg);font-weight:800}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-strong)}
+.facts div{padding:14px 16px 4px 0}
+.facts div + div{padding-left:16px;border-left:1px solid var(--line)}
+.facts span{display:block;font-size:0.6875rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);font-weight:600;margin-bottom:4px}
+.facts b{font-weight:700}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){padding-left:0;border-left:0}}
+
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);margin-bottom:24px}
+.stat{padding:22px 18px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.stat:last-child{border-right:0}
+.stat .v{font-size:clamp(2rem,4vw,3rem);font-weight:900;letter-spacing:-0.06em;line-height:1}
+.stat .v small{font-size:0.5em;font-weight:700;letter-spacing:-0.02em;margin-left:0.12em}
+.stat .d{font-size:var(--step-0);color:var(--muted);line-height:1.4}
+@media (max-width:820px){.ledger{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{border-top:1px solid var(--line-strong);padding-block:48px 16px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px}
+.no{font-size:var(--step-0);font-weight:600;letter-spacing:0.06em;color:var(--muted)}
+h2{font-size:var(--step-4);font-weight:800;letter-spacing:-0.05em;line-height:1;margin:0 0 24px;text-wrap:balance}
+p{margin:0 0 16px;max-width:68ch}
+.big-p{font-size:var(--step-2);line-height:1.55}
+@media (max-width:720px){section{grid-template-columns:1fr;gap:8px}}
+
+.users{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:8px}
+.user{padding:18px 20px 8px 0}
+.user + .user{padding-left:20px;border-left:1px solid var(--line)}
+.user h3,.item h3{margin:0 0 6px;font-size:var(--step-2);font-weight:800;letter-spacing:-0.02em}
+.user p{color:var(--muted);font-size:var(--step-1)}
+@media (max-width:820px){.users{grid-template-columns:1fr}.user + .user{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+.items{counter-reset:it;border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding-block:18px;border-bottom:1px solid var(--line)}
+.item::before{counter-increment:it;content:counter(it,decimal-leading-zero);font-size:var(--step-0);color:var(--faint);padding-top:4px}
+.item p{color:var(--muted);margin:0}
+.item p b{color:var(--fg);font-weight:700}
+
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.stack span{font-size:0.75rem;background:var(--chip);padding:3px 8px;border-radius:4px}
+.note{border-left:2px solid var(--fg);padding:4px 0 4px 16px;color:var(--muted);max-width:68ch}
+.note b{color:var(--fg)}
+
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:var(--step-0);color:var(--faint)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;background:var(--fg);color:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:10px 18px;text-decoration:none;font-size:var(--step-1)}
+.btn:hover{background:transparent;color:var(--fg)}
+.btn.ghost{background:transparent;color:var(--fg)}
+.btn.ghost:hover{background:var(--fg);color:var(--bg)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+</style>
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="in">
+    <a href="../index.html#projects">&larr; Back to projects</a>
+    <span class="meta">P-11 / Case study</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="meta">Land2grid</div>
+    <div>
+      <h1>Building the product and the story <span class="g">for a renewables startup.</span></h1>
+      <p class="lede">Land2grid helps solar developers and industrial power buyers secure land and a grid connection. I joined the founding team in November 2026 and own <b>product, research, content and go-to-market</b>: the website and partner portal, the state-by-state research behind them, and how buyers find us.</p>
+      <div class="facts">
+        <div><span>Role</span><b>Product &amp; Technology</b></div>
+        <div><span>Team</span><b>Founding team, part-time</b></div>
+        <div><span>Timeline</span><b>Nov 2026 to present</b></div>
+        <div><span>Live</span><b><a href="https://land2grid.com" target="_blank" rel="noopener">land2grid.com</a></b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger" aria-label="Key numbers">
+    <div class="stat"><span class="v">8<small> days</small></span><span class="d">from first build to a live site and partner portal</span></div>
+    <div class="stat"><span class="v">~50<small> changes</small></span><span class="d">shipped in 10 days to turn the site into a partner workspace</span></div>
+    <div class="stat"><span class="v">7<small> states</small></span><span class="d">of grid connection rules mapped from about 97 sources</span></div>
+    <div class="stat"><span class="v">134<small> posts</small></span><span class="d">planned across 4 platforms, plus 6 published articles</span></div>
+  </div>
+
+  <section>
+    <div class="no">01 / Problem</div>
+    <div>
+      <h2>Good land is easy to find. Getting it connected is not.</h2>
+      <p class="big-p">A solar project needs three things to line up: land, a grid connection and someone who will buy the power. Each runs on its own paperwork and its own state rules, and most of it moves through phone calls and PDFs. Projects stall in the gaps between them.</p>
+      <p>Land2grid's offer is to handle all three with one accountable team. When I joined, that offer existed only in conversations. There was no product that showed it, no research a client could rely on, and no way for a buyer to find the company online.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="no">02 / Users</div>
+    <div>
+      <h2>Three groups, three different questions.</h2>
+      <div class="users">
+        <div class="user"><h3>Developers</h3><p>Solar developers and EPC contractors want to know if a site can be built and connected, how long it will take and what it will cost.</p></div>
+        <div class="user"><h3>Industrial power buyers</h3><p>Factories and large businesses want cheaper, greener power and need to know which route their state allows and what they would save.</p></div>
+        <div class="user"><h3>Landowners</h3><p>The supply side. They want a clear, fair process and to know what happens to their land once a project starts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="no">03 / Product</div>
+    <div>
+      <h2>From a brochure site to a partner workspace.</h2>
+      <p>I built with AI coding tools. My job was the product side: deciding what to build and in what order, writing the requirements, and reviewing every change on a deploy preview before it went live.</p>
+      <div class="items">
+        <div class="item"><div><h3>Live site and project map in 8 days</h3><p>Took land2grid.com from a first build to a live marketing site with an interactive India project map, and a partner and admin portal with log-in and role-based access.</p></div></div>
+        <div class="item"><div><h3>Partner workspace</h3><p>Shipped <b>about 50 changes in 10 days</b> that let partners work with us inside the product: company sign-up with admin approval, private project data, a document room, an updates feed with a weekly email, site screening, and a cost and time estimator.</p></div></div>
+        <div class="item"><div><h3>A page for power buyers</h3><p>Added a page written for industrial buyers, with updated terms and privacy policy and analytics that run only after cookie consent.</p></div></div>
+        <div class="item"><div><h3>No lead waits</h3><p>Sent every website enquiry to the admin dashboard and the team inbox at the same time, so nobody has to remember to check, and corrected the privacy policy to match how the data is actually stored.</p></div></div>
+        <div class="item"><div><h3>UI and UX audit</h3><p>Audited the partner workspace against its own users and found <b>24 issues, 9 of them high priority</b>. Fixed five of them the same day.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="no">04 / Research</div>
+    <div>
+      <h2>Research that the product and the sales pitch both stand on.</h2>
+      <p>Grid connection rules differ by state and are spread across regulator orders, utility notices and fee schedules. I turned them into one reference the team and the product can use.</p>
+      <div class="items">
+        <div class="item"><div><h3>State-by-state connection guide</h3><p>Started with one state and grew it to <b>7</b>, from <b>about 97 sources (76 primary)</b>. It itemises <b>83 fees</b> by amount, unit, timing and who gets paid, lays out the steps in order and gives each state a confidence score, so we say how sure we are.</p></div></div>
+        <div class="item"><div><h3>Dashboard and estimator</h3><p>Put the research behind an admin dashboard on the site, with an estimator that turns project capacity and voltage level into connection cost and time.</p></div></div>
+        <div class="item"><div><h3>One source of truth</h3><p>Every state fact in our partner deck comes from this dashboard, not from memory.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="no">05 / Go-to-market</div>
+    <div>
+      <h2>Content that explains, before it sells.</h2>
+      <p>Our buyers are engineers and finance teams. They trust a company that explains the rules clearly, so the content plan leads with explainers and keeps promotion light.</p>
+      <div class="items">
+        <div class="item"><div><h3>6 published articles</h3><p>Plain-language explainers on <a href="https://land2grid.com/insights.html" target="_blank" rel="noopener">the site</a>, such as open access versus group captive, what a load flow study tells you, and where land aggregation stalls a project.</p></div></div>
+        <div class="item"><div><h3>Benchmark before plan</h3><p>Tracked how often <b>25 renewables brands</b> post. Most post on YouTube about once every five weeks, so a steady, useful channel is an open lane.</p></div></div>
+        <div class="item"><div><h3>A 134-post calendar</h3><p>Planned posts across YouTube, Shorts, LinkedIn and Instagram, with a live dashboard that counts posts and views by platform.</p></div></div>
+        <div class="item"><div><h3>Guardrails on claims</h3><p>Every piece goes through a review step, and a claims register blocks any figure we have not confirmed from going out.</p></div></div>
+        <div class="item"><div><h3>One brand</h3><p>Found three diverging brand looks with 18 conflicts between them and merged them into one standard, with a single logo in three formats.</p></div></div>
+        <div class="item"><div><h3>Findable by search and AI</h3><p>Wrote a search and AI visibility plan with 25 prompts to track and 12 page ideas, and shipped quick fixes like a sitemap and richer company data for search engines.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="no">06 / Reflection</div>
+    <div>
+      <h2>What I'd tell the next person.</h2>
+      <p class="note"><b>It is early.</b> Most of the numbers here measure what was built and shipped, not what it achieved. The analytics and content dashboard are in place so the next step is to measure enquiries, views and partner sign-ups and let those decide what gets built next.</p>
+      <p>Building with AI moved the bottleneck from writing code to deciding what is worth building and checking it is right. Reviewing every change on a preview link before release, and writing requirements clearly enough for anyone to check, mattered more than speed.</p>
+      <div class="stack"><span>Claude (AI coding)</span><span>GitHub</span><span>Netlify deploy previews</span><span>Supabase</span><span>PostHog</span><span>Google Sheets</span><span>Primary regulatory documents</span></div>
+      <div class="cta">
+        <a class="btn" href="https://land2grid.com" target="_blank" rel="noopener">Visit land2grid.com</a>
+        <a class="btn ghost" href="../index.html#projects">Back to all projects</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Abhilash Krishna Susarla</span>
+    <span>Based in Bengaluru, Karnataka</span>
+  </footer>
+</main>
+
+</body>
+</html>
