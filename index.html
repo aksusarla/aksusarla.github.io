@@ -7,6 +7,16 @@
 <meta name="color-scheme" content="light dark">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Abhilash Susarla</title>
+<link rel="canonical" href="https://aksusarla.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aksusarla.github.io/">
+<meta property="og:title" content="Abhilash Susarla: analyst and product portfolio">
+<meta property="og:description" content="Products, internal tools and analysis. Based in Bengaluru, looking for a first full-time role.">
+<meta property="og:image" content="https://aksusarla.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&display=swap">
@@ -146,8 +156,8 @@ section.collapsed{padding-block:36px}
 .view{width:32px;height:32px;flex:none;border:1px solid var(--line);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--fg);transition:border-color .2s,background .2s,color .2s}
 .view svg{width:14px;height:14px}
 .view:hover{border-color:var(--fg);background:var(--fg);color:var(--bg)}
-.view[aria-disabled="true"]{opacity:.35;cursor:not-allowed}
-.view[aria-disabled="true"]:hover{background:transparent;color:var(--fg);border-color:var(--line)}
+.view.none{visibility:hidden}
+@media (max-width:560px){.view.none{display:none}}
 .pexp{display:grid;grid-template-rows:1fr;transition:grid-template-rows .5s var(--ease),opacity .4s}
 .pexp > .inner{overflow:hidden;min-height:0}
 .proj.closed .pexp{grid-template-rows:0fr;opacity:0}
@@ -225,7 +235,7 @@ section.collapsed{padding-block:36px}
 .contact{display:grid;grid-template-columns:120px 1fr;gap:24px;padding-block:8px 24px}
 .contact h2{font-size:var(--step-5);font-weight:900;letter-spacing:-0.065em;line-height:0.92;margin:0 0 28px;text-wrap:balance}
 .contact h2 .g{color:var(--ghost)}
-.email{display:inline-flex;align-items:center;gap:12px}
+.email{text-decoration:none;display:inline-flex;align-items:center;gap:12px}
 .email .ico{width:0.95em;height:0.95em;flex:none}
 .email > span{user-select:all}
 .email:hover{font-style:italic}
@@ -358,8 +368,10 @@ body{transition:background-color .4s,color .4s}
         <div class="bhead"><h3>Technical</h3></div>
         <div class="skill"><h4>Excel (Advanced)</h4></div>
         <div class="skill"><h4>Google Sheets &amp; Apps Script</h4></div>
-        <div class="skill"><h4>SQL</h4></div>
+        <div class="skill"><h4>SQL &amp; Supabase</h4></div>
         <div class="skill"><h4>Python (Pandas, NumPy, scikit-learn)</h4></div>
+        <div class="skill"><h4>Product Analytics (PostHog)</h4></div>
+        <div class="skill"><h4>Product Requirements (PRDs) &amp; Personas</h4></div>
         <div class="skill"><h4>Dashboarding &amp; Power BI</h4></div>
         <div class="skill"><h4>Git &amp; GitHub</h4></div>
         <div class="skill"><h4>Financial Modelling</h4></div>
@@ -384,23 +396,24 @@ body{transition:background-color .4s,color .4s}
     <div class="sec-head">
       <span class="sec-no">02 / 06</span>
       <h2 class="sec-title">Experience</h2>
-      <span class="sec-count">5 roles · 2023 → 2027</span>
+      <span class="sec-count">5 roles · 2023 → 2026</span>
     </div>
 
     <div class="xp">
       <article class="role fade-rise">
-        <div class="when">Jul 2026 –<br>Jan 2027<span>6 months</span><span class="type">Internship</span></div>
+        <div class="when">Jul 2026 –<br>Dec 2026<span>5 months</span><span class="type">Internship</span></div>
         <div>
           <h3>Intern, Energy Transition</h3>
           <p class="org"><img class="wm wm-dark" src="logos/zetwerk-dark.png" alt="Zetwerk" onerror="this.remove()"><img class="wm wm-light" src="logos/zetwerk-light.png" alt="Zetwerk" onerror="this.remove()">Zetwerk Manufacturing · Central Org · Bengaluru</p>
           <ul>
-            <li><span>One of the first <b>3</b> hires in a newly formed renewables sub-business unit with no existing playbook. Owned pieces of nearly every function: modelling, regulatory research, legal coordination and consultant management.</span></li>
-            <li><span>Coordinated <b>50+</b> consultants across the workstreams involved in setting up the unit, as the team's single point of contact for inputs, timelines and follow-ups.</span></li>
-            <li><span>Evaluated <b>2,500+ MW</b> of deals in about 3 months and built the pipeline system that tracks <b>100+</b> of them: a master tracker, live views, a management dashboard and a daily email digest at 08:00 IST.</span></li>
+            <li><span>Part of a <b>3-person</b> team in a renewables sub-business unit, moving the business one step up the value chain. Owned pieces of nearly every function: modelling, regulatory research, legal coordination and consultant management.</span></li>
+            <li><span>Coordinated <b>50+</b> consultants across the workstreams involved in the unit's work, as the team's single point of contact for inputs, timelines and follow-ups.</span></li>
+            <li><span>Evaluated <b>2,500+ MW</b> of deals in about 3 months and built the pipeline system that tracked <b>100+</b> of them: a master tracker, live views, a management dashboard and a daily email digest at 08:00 IST.</span></li>
             <li><span>Ran <b>1M+</b> scenarios through a Python engine on a 25-year IRR model, giving business development a negotiating range for each deal.</span></li>
-            <li><span>Automated the 20-page term sheet, the first step towards a 25-year power deal, cutting preparation from days to <b>under 3 minutes</b> and pricing it regulation-first.</span></li>
+            <li><span>Automated the 20-page term sheet, the first step towards a 25-year power deal, cutting preparation from days to <b>under a minute</b> and pricing it regulation-first.</span></li>
+            <li><span>Built a request tracker for design work with automated emails and follow-ups, cutting turnaround from about a week to <b>under 2 days</b>.</span></li>
             <li><span>Audited <b>4</b> live project-finance models and caught material errors before they reached decision-makers.</span></li>
-            <li><span>Ran tender analysis, IRR and debt modelling, and regulatory research across <b>15+</b> states.</span></li>
+            <li><span>Ran tender analysis, IRR and debt modelling, and regulatory research across <b>15</b> states.</span></li>
             <li><span>Used Claude every day for research, data extraction and the repetitive parts of analysis, and to build process automations, so the work moved much faster.</span></li>
           </ul>
         </div>
@@ -409,7 +422,7 @@ body{transition:background-color .4s,color .4s}
       <article class="role fade-rise">
         <div class="when">Jul 2025 –<br>Dec 2025<span>6 months</span><span class="type">Internship</span></div>
         <div>
-          <h3>Research Intern</h3>
+          <h3>Intern</h3>
           <p class="org"><img class="logo" src="logos/bits.png" alt="" onerror="this.remove()">WILP Intelligent Systems Laboratory · BITS Pilani</p>
           <ul>
             <li><span>Ran milestone planning, weekly progress tracking and documentation for an experimental reinforcement-learning project, keeping delivery on time.</span></li>
@@ -438,11 +451,11 @@ body{transition:background-color .4s,color .4s}
       <article class="role fade-rise">
         <div class="when">May 2024 –<br>Jul 2024<span>3 months</span><span class="type">Internship</span></div>
         <div>
-          <h3>Summer Intern</h3>
+          <h3>Intern</h3>
           <p class="org"><img class="logo" src="logos/dunlin.png" alt="" onerror="this.remove()">Dunlin.ai · BITS Practice School-1</p>
           <ul>
             <li><span>Supported go-to-market content and market research for an AI bookkeeping product.</span></li>
-            <li><span>Ran outreach to <b>50</b> Indian CPA firms serving US clients.</span></li>
+            <li><span>Ran outreach to about <b>50</b> Indian CPA firms serving US clients.</span></li>
           </ul>
         </div>
       </article>
@@ -453,8 +466,8 @@ body{transition:background-color .4s,color .4s}
           <h3>Strategic Team Member</h3>
           <p class="org"><img class="logo" src="logos/bits.png" alt="" onerror="this.remove()">Student Welfare Division Nucleus · BITS Pilani Hyderabad</p>
           <ul>
-            <li><span>Selected as <b>1 of 4</b> from 120+ applicants to work with the Chief Warden and Associate Dean on technology for about 5,000 residential students across 12 hostels.</span></li>
-            <li><span>Scoped the SWD App, aligned stakeholders and supported its rollout: Gate Pass cut peak exit waits from <b>30–60 minutes to zero</b>, and SWDPay, a closed-loop campus wallet, serves <b>5,000+</b> daily active users.</span></li>
+            <li><span>Selected as <b>1 of 4</b> from 120+ applicants to work with the Chief Warden and Associate Dean on technology for <b>5,000+</b> stakeholders across 12 hostels.</span></li>
+            <li><span>Scoped the SWD App, aligned stakeholders and supported its rollout: Gate Pass cut peak exit waits from <b>30–60 minutes to zero</b>, and SWDPay, a closed-loop campus wallet, reached about <b>5,000</b> daily users.</span></li>
             <li><span>Ran a post-launch feedback loop across several versions of the app, keeping features with <b>50%+</b> user acceptance and adding new ones as new student problems came up.</span></li>
             <li><span>Wrote <b>4</b> user manuals for students, security guards, hostel admins and mess vendors, which cleared first-quarter rollout friction and set standard operating procedures.</span></li>
           </ul>
@@ -467,10 +480,10 @@ body{transition:background-color .4s,color .4s}
     <div class="sec-head">
       <span class="sec-no">03 / 06</span>
       <h2 class="sec-title">Projects</h2>
-      <span class="sec-count" id="pcount">10 projects</span>
+      <span class="sec-count" id="pcount">13 projects</span>
     </div>
 
-    <p class="intro reveal">Work that used to be slow, manual or guessed at and what it looks like now, plus a go-to-market plan, a stock research tool and a product I'm building on my own.</p>
+    <p class="intro reveal">Work that used to be slow, manual or guessed at and what it looks like now, plus products I've built from scratch.</p>
 
     <div class="plist">
     <!--
@@ -493,10 +506,30 @@ body{transition:background-color .4s,color .4s}
         </div>
       </article>
     -->
-      <article class="proj fade-rise" data-link="" data-k="auto">
-        <div class="pid"><b>P-01</b><span class="kind">Automation</span></div>
+      <article class="proj fade-rise" data-link="https://land2grid.com" data-k="product">
+        <div class="pid"><b>P-01</b><span class="kind">Product &amp; Analytics</span></div>
         <div class="pbody">
-          <div class="phead"><h3>Automated Term Sheet &amp; Landed Cost Engine</h3><span class="status live">Live</span></div>
+          <div class="phead"><h3>land2grid: Renewable Project Platform &amp; Client Portal</h3><span class="status live">Live</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Renewable projects run for months and depend on land, grid connectivity and power agreements all moving together, partly online and partly offline. Clients and teams needed one place to see where each site stands.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Site and portal.</b> Built the public site and a client portal with signup and login on a Supabase backend.</li>
+                <li><b>Dashboard.</b> Built a live projects map of India with state drill-down and a stage filter, showing land, grid connectivity and PPA status for each site.</li>
+                <li><b>Access.</b> Designed onboarding around company-email signup, email verification and manual approval, so project data is shared only with approved clients.</li>
+                <li><b>Workflows.</b> Designed internal project dashboards around different user personas, with built-in reminders so long projects stay on track. They are now rolling out across teams.</li>
+                <li><b>Measure.</b> Wrote the SQL in Supabase and set up PostHog to track how visitors and clients use the site and portal.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Supabase</span><span>SQL</span><span>PostHog</span><span>HTML · JavaScript</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">670<small>+ MW</small></span><p>of projects across 14 sites and 9 states tracked on the live dashboard. Part-time work with the founding team since Nov 2026.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="auto">
+        <div class="pid"><b>P-02</b><span class="kind">Automation</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>Automated Term Sheet &amp; Landed Cost Engine</h3><span class="status">Built at Zetwerk</span></div>
           <div class="steps">
             <div class="step"><span class="label">Problem</span><p>The term sheet is a 20-page document and the first major step towards signing a 25-year power deal. It took days to prepare, and its pricing was first built on IEX market data, an accepted source that misses most of what a consumer actually pays: state regulations, utility charges and policy orders.</p></div>
             <div class="step"><span class="label">Approach</span>
@@ -508,15 +541,138 @@ body{transition:background-color .4s,color .4s}
               </ol>
             </div>
             <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Google Sheets</span><span>Apps Script</span><span>Document generation</span><span>IEX market data</span><span>Regulator tariff orders</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">&lt;3<small> min</small></span><p>to generate a ready 20-page term sheet, down from days, priced on 80+ primary documents across 15 states, with a clear negotiating range for every deal.</p></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">&lt;1<small> min</small></span><p>to generate a ready 20-page term sheet, down from days, priced on 80+ primary documents across 15 states, with a clear negotiating range for every deal.</p></div>
           </div>
         </div>
       </article>
-
-      <article class="proj fade-rise" data-link="" data-k="model">
-        <div class="pid"><b>P-02</b><span class="kind">Financial Modelling</span></div>
+      <article class="proj fade-rise" data-link="" data-k="product">
+        <div class="pid"><b>P-03</b><span class="kind">Product</span></div>
         <div class="pbody">
-          <div class="phead"><h3>IRR Model &amp; Deal Optimisation Engine</h3><span class="status live">In use</span></div>
+          <div class="phead"><h3>SWD App: Gate Pass &amp; SWDPay</h3><span class="status">Shipped</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Leaving campus at peak hours meant waiting 30 to 60 minutes at the gate, and everyday campus payments had no single system.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Scope.</b> Scoped the app with the Chief Warden and Associate Dean, and aligned students, guards, hostel admins and mess vendors.</li>
+                <li><b>Rollout.</b> Supported the launch of Gate Pass and SWDPay, a closed-loop campus wallet, and wrote 4 user manuals.</li>
+                <li><b>Feedback.</b> Kept features with 50%+ user acceptance and added new ones as student problems came up.</li>
+                <li><b>PRD.</b> Wrote a retrospective product requirements document covering personas, P0 to P2 priorities, success metrics, rollout and proposed instrumentation.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>PRD writing</span><span>User personas</span><span>Success metrics</span><span>User feedback</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">0<small>&nbsp;min</small></span><p>peak exit wait, down from 30 to 60 minutes, with about 5,000 daily users on SWDPay.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="https://github.com/aksusarla/market-analysis-tool" data-k="data">
+        <div class="pid"><b>P-04</b><span class="kind">Data &amp; ML</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>Market Analysis Tool: NSE Stock Ranker &amp; Backtest</h3><span class="status live">Live</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Most stock-picking claims online are never tested honestly. I wanted to know whether a simple machine-learning model could rank Indian stocks better than common rules once look-ahead bias and trading costs are taken out.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Data.</b> Cleaned 12+ years of daily NSE data for 3,200+ stocks, fixing split and demerger gaps, and built a point-in-time universe of the 500 most liquid stocks on each date.</li>
+                <li><b>Features.</b> Engineered 19 features covering momentum, trend, volatility, beta, volume, delivery % and market regime.</li>
+                <li><b>Model.</b> Trained Ridge and LightGBM models walk-forward, retrained every 6 months, and compared them with four rule-based strategies and the Nifty 50 after 25 bp per side costs.</li>
+                <li><b>Guardrails.</b> Wrote tests that corrupt future prices to prove no look-ahead, then ran a 32-configuration sweep and a weekly automated refresh on GitHub Actions.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas · NumPy</span><span>scikit-learn</span><span>LightGBM</span><span>pytest</span><span>GitHub Actions</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">1.2<small> Sharpe</small></span><p>for the ML model after costs, with the smallest drawdown of any strategy tested, including the Nifty 50. This is the best of 32 setups, so I would expect weaker live results. Educational research, not investment advice.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="auto">
+        <div class="pid"><b>P-05</b><span class="kind">Automation</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>Design Request Tracker</h3><span class="status">Built at Zetwerk</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Design work was requested and chased by hand. A typical request took about a week to come back.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Intake.</b> Set up one Google Sheet where every design request is logged.</li>
+                <li><b>Follow-ups.</b> Automated the request emails and follow-ups, so nobody had to chase manually.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Google Sheets</span><span>Workflow automation</span><span>Automated emails</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">&lt;2<small>&nbsp;days</small></span><p>to turn a design request around, down from about a week.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="data">
+        <div class="pid"><b>P-06</b><span class="kind">Data &amp; BD</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>Solar Offtaker Screen: BRSR-Based BD Targeting</h3><span class="status">Built at Zetwerk</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Finding new commercial and industrial offtakers for solar power meant relying on known contacts and market data that missed most public companies entirely. There was no systematic way to tell which NSE-listed companies were actually worth approaching.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Source.</b> Parsed 1,267 SEBI BRSR (Business Responsibility and Sustainability Report) XBRL filings of NSE-listed companies in Python.</li>
+                <li><b>Dataset.</b> Built a company-level dataset of electricity use, renewable share and turnover straight from the filings.</li>
+                <li><b>Screen.</b> Ran a multi-stage funnel (data-quality checks, sector exclusions, turnover and grid-demand thresholds, renewable-share cutoff) to narrow 1,267 filers down to a real shortlist.</li>
+                <li><b>Dashboard.</b> Built an interactive HTML dashboard: sector-level renewable-vs-grid breakdowns, a turnover-vs-grid-demand scatter by sector, the screening funnel, and a sortable shortlist table linked back to each company's source filing.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas</span><span>SEBI BRSR / XBRL filings</span><span>Interactive HTML dashboard</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">266<small> companies</small></span><p>shortlisted from 1,267 filers, representing an estimated 56,701 MWp of solar potential, used at Zetwerk to prioritise Business Development outreach to commercial and industrial offtakers.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="product">
+        <div class="pid"><b>P-07</b><span class="kind">AI &amp; Operations</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>AI-Powered Sponsorship Operations</h3><span class="status">Done</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Sponsorship for a 10K+ footfall fest ran on scattered spreadsheets, cold lists and individual memory. Every season the team relearned the same tasks, and nothing carried over.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Prospecting.</b> Researched brands across social media and other festivals' websites to map who sponsored them, then found the people who made the decisions.</li>
+                <li><b>Paperwork.</b> Set up AI to draft a first-version MoU straight from meeting notes or structured prompts, with the right plugins and guardrails.</li>
+                <li><b>Follow-ups.</b> Used AI to draft and schedule follow-ups so no account went quiet.</li>
+                <li><b>Operations.</b> Built AI-assisted frameworks for the repeated work: training new members, team incentives, tracking sponsor-provided inventory and keeping one clean source of data.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Sponsor research</span><span>Social media · fest sites</span><span>AI note-takers</span><span>LLM prompting &amp; guardrails</span><span>Google Sheets</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">₹81<small>L+</small></span><p>raised across 50+ partners, with conversion up about 30% year on year, and a system the next team could run without starting from zero.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="https://aksusarla.github.io/timepass" data-k="product">
+        <div class="pid"><b>P-08</b><span class="kind">Product</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>Timepass: Movie Games for Indian Get-Togethers</h3><span class="status">Beta</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>Family dinners, parties and long car rides in India often go quiet. Most party games need an app, a login or a deck of cards, and few are built around the films people here actually watch.</p></div>
+            <div class="step"><span class="label">Approach</span>
+              <ol class="phases">
+                <li><b>Spec.</b> Wrote the product spec first: who it is for, which games, how scoring works and what ships in each version.</li>
+                <li><b>Build.</b> Built it solo with AI as a web app. No install or login, and one phone runs the game for the whole room.</li>
+                <li><b>Games.</b> Shipped Movie Guess (a 4-clue ladder with teams, timer and scoring) and Imposter Movie (pass-and-play), in Telugu and Tamil.</li>
+                <li><b>Next.</b> Building online rooms so everyone can play from their own phone, plus a third game.</li>
+              </ol>
+            </div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Next.js</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Claude</span><span>GitHub</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">2<small> games</small></span><p>live in public beta, built end to end on my own: spec, design, build and release.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="data">
+        <div class="pid"><b>P-09</b><span class="kind">Data &amp; ML</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>LinkedIn Hiring Efficiency Analysis</h3><span class="status">Done</span></div>
+          <div class="steps">
+            <div class="step"><span class="label">Problem</span><p>What makes a job posting attract candidates, and how efficiently does it hire?</p></div>
+            <div class="step"><span class="label">Approach</span><p>Cleaned large LinkedIn datasets, engineered hiring-efficiency metrics, and compared postings across segments.</p></div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas · NumPy</span><span>SQL</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">3<small> drivers</small></span><p>identified: salary band, remote status and location.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj fade-rise" data-link="" data-k="model">
+        <div class="pid"><b>P-10</b><span class="kind">Financial Modelling</span></div>
+        <div class="pbody">
+          <div class="phead"><h3>IRR Model &amp; Deal Optimisation Engine</h3><span class="status">Built at Zetwerk</span></div>
           <div class="steps">
             <div class="step"><span class="label">Problem</span><p>The team had only a rough sense of how a solar project's cash flows behaved, and deals kept stalling. A single IRR at a single tariff said whether a deal worked, but not which combination of levers would make it work.</p></div>
             <div class="step"><span class="label">Approach</span>
@@ -534,12 +690,10 @@ body{transition:background-color .4s,color .4s}
           </div>
         </div>
       </article>
-
-
       <article class="proj fade-rise" data-link="" data-k="model">
-        <div class="pid"><b>P-03</b><span class="kind">Energy Modelling</span></div>
+        <div class="pid"><b>P-11</b><span class="kind">Energy Modelling</span></div>
         <div class="pbody">
-          <div class="phead"><h3>Solar + Battery Storage Sizing</h3><span class="status live">In use</span></div>
+          <div class="phead"><h3>Solar + Battery Storage Sizing</h3><span class="status">Built at Zetwerk</span></div>
           <div class="steps">
             <div class="step"><span class="label">Problem</span><p>Every client uses power differently through the day, and every state sets its own storage rules. Size the plant too small and the evening goes uncovered. Size it too big and the client pays for power nobody uses. A rule of thumb could not answer how much solar and how much battery each deal actually needed.</p></div>
             <div class="step"><span class="label">Approach</span>
@@ -556,40 +710,26 @@ body{transition:background-color .4s,color .4s}
           </div>
         </div>
       </article>
-
-      <article class="proj fade-rise" data-link="" data-k="product">
-        <div class="pid"><b>P-04</b><span class="kind">AI &amp; Operations</span></div>
+      <article class="proj fade-rise" data-link="" data-k="bd">
+        <div class="pid"><b>P-12</b><span class="kind">BD &amp; Commercial</span></div>
         <div class="pbody">
-          <div class="phead"><h3>AI-Powered Sponsorship Operations</h3><span class="status">Done</span></div>
+          <div class="phead"><h3>Commercial Offtaker Segment Mapping</h3><span class="status">Built at Zetwerk</span></div>
           <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>Sponsorship for a 10K+ footfall fest ran on scattered spreadsheets, cold lists and individual memory. Every season the team relearned the same tasks, and nothing carried over.</p></div>
+            <div class="step"><span class="label">Problem</span><p>A list of companies to target is only half the job. Cold outreach to commercial accounts was slow, and nobody knew which of them the company already had a way into.</p></div>
             <div class="step"><span class="label">Approach</span>
               <ol class="phases">
-                <li><b>Prospecting.</b> Used browser-extension crawlers across Instagram, Facebook and other festivals' websites to map which brands sponsored them and the accounts behind those deals, then researched the people who made the decisions.</li>
-                <li><b>Paperwork.</b> Set up AI to draft a first-version MoU straight from meeting notes or structured prompts, with the right plugins and guardrails.</li>
-                <li><b>Follow-ups.</b> Used AI to draft and schedule follow-ups so no account went quiet.</li>
-                <li><b>Operations.</b> Built AI-assisted frameworks for the repeated work: training new members, team incentives, tracking sponsor-provided inventory and keeping one clean source of data.</li>
+                <li><b>Map.</b> Mapped commercial and industrial target accounts across 8 sub-segments: IT parks and offices, malls and retail, hospitals, hotels, data centres, educational institutions, cold storage and warehousing, and others.</li>
+                <li><b>Match.</b> Cross-referenced every account against the company's database of existing and ongoing partnerships.</li>
+                <li><b>Route.</b> For each target, identified the internal connection and the right person to reach, turning a cold list into a relationship-backed one.</li>
               </ol>
             </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Web crawlers</span><span>Instagram · Facebook · fest sites</span><span>AI note-takers</span><span>LLM prompting &amp; guardrails</span><span>Google Sheets</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">₹81<small>L+</small></span><p>raised across 50+ partners, with conversion up about 30% year on year, and a system the next team could run without starting from zero.</p></div>
-          </div>
-        </div>
-      </article>
-      <article class="proj fade-rise" data-link="" data-k="data">
-        <div class="pid"><b>P-05</b><span class="kind">Data &amp; ML</span></div>
-        <div class="pbody">
-          <div class="phead"><h3>LinkedIn Hiring Efficiency Analysis</h3><span class="status">Done</span></div>
-          <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>What makes a job posting attract candidates, and how efficiently does it hire?</p></div>
-            <div class="step"><span class="label">Approach</span><p>Cleaned large LinkedIn datasets, engineered hiring-efficiency metrics, and compared postings across segments.</p></div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas · NumPy</span><span>SQL</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">3<small> drivers</small></span><p>identified: salary band, remote status and location.</p></div>
+            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Excel</span><span>Account mapping</span><span>Partnership database</span></div></div>
+            <div class="step impact"><span class="label">Impact</span><span class="big">8<small> segments</small></span><p>mapped to warm internal relationships, so outreach starts from a known contact instead of a cold email.</p></div>
           </div>
         </div>
       </article>
       <article class="proj fade-rise" data-link="projects/flowy-gtm-plan.pdf" data-k="gtm">
-        <div class="pid"><b>P-06</b><span class="kind">Marketing &amp; GTM</span></div>
+        <div class="pid"><b>P-13</b><span class="kind">Marketing &amp; GTM</span></div>
         <div class="pbody">
           <div class="phead"><h3>Flowy Go-To-Market Plan</h3><span class="status">Submitted</span></div>
           <div class="steps">
@@ -608,81 +748,6 @@ body{transition:background-color .4s,color .4s}
           </div>
         </div>
       </article>
-      <article class="proj fade-rise" data-link="" data-k="data">
-        <div class="pid"><b>P-07</b><span class="kind">Data &amp; BD</span></div>
-        <div class="pbody">
-          <div class="phead"><h3>Solar Offtaker Screen: BRSR-Based BD Targeting</h3><span class="status live">Live</span></div>
-          <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>Finding new commercial and industrial offtakers for solar power meant relying on known contacts and market data that missed most public companies entirely. There was no systematic way to tell which NSE-listed companies were actually worth approaching.</p></div>
-            <div class="step"><span class="label">Approach</span>
-              <ol class="phases">
-                <li><b>Source.</b> Parsed 1,267 SEBI BRSR (Business Responsibility and Sustainability Report) XBRL filings of NSE-listed companies in Python.</li>
-                <li><b>Dataset.</b> Built a company-level dataset of electricity use, renewable share and turnover straight from the filings.</li>
-                <li><b>Screen.</b> Ran a multi-stage funnel (data-quality checks, sector exclusions, turnover and grid-demand thresholds, renewable-share cutoff) to narrow 1,267 filers down to a real shortlist.</li>
-                <li><b>Dashboard.</b> Built an interactive HTML dashboard: sector-level renewable-vs-grid breakdowns, a turnover-vs-grid-demand scatter by sector, the screening funnel, and a sortable shortlist table linked back to each company's source filing.</li>
-              </ol>
-            </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas</span><span>SEBI BRSR / XBRL filings</span><span>Interactive HTML dashboard</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">266<small> companies</small></span><p>shortlisted from 1,267 filers, representing an estimated 56,701 MWp of solar potential, used at Zetwerk to prioritise Business Development outreach to commercial and industrial offtakers.</p></div>
-          </div>
-        </div>
-      </article>
-      <article class="proj fade-rise" data-link="" data-k="bd">
-        <div class="pid"><b>P-08</b><span class="kind">BD &amp; Commercial</span></div>
-        <div class="pbody">
-          <div class="phead"><h3>Commercial Offtaker Segment Mapping</h3><span class="status live">In use</span></div>
-          <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>A list of companies to target is only half the job. Cold outreach to commercial accounts was slow, and nobody knew which of them the company already had a way into.</p></div>
-            <div class="step"><span class="label">Approach</span>
-              <ol class="phases">
-                <li><b>Map.</b> Mapped commercial and industrial target accounts across 8 sub-segments: IT parks and offices, malls and retail, hospitals, hotels, data centres, educational institutions, cold storage and warehousing, and others.</li>
-                <li><b>Match.</b> Cross-referenced every account against the company's database of existing and ongoing partnerships.</li>
-                <li><b>Route.</b> For each target, identified the internal connection and the right person to reach, turning a cold list into a relationship-backed one.</li>
-              </ol>
-            </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Excel</span><span>Account mapping</span><span>Partnership database</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">8<small> segments</small></span><p>mapped to warm internal relationships, so outreach starts from a known contact instead of a cold email.</p></div>
-          </div>
-        </div>
-      </article>
-      <article class="proj fade-rise" data-link="https://github.com/aksusarla/market-analysis-tool" data-k="data">
-        <div class="pid"><b>P-09</b><span class="kind">Data &amp; ML</span></div>
-        <div class="pbody">
-          <div class="phead"><h3>Market Analysis Tool: NSE Stock Ranker &amp; Backtest</h3><span class="status live">Live</span></div>
-          <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>Most stock-picking claims online are never tested honestly. I wanted to know whether a simple machine-learning model could rank Indian stocks better than common rules once look-ahead bias and trading costs are taken out.</p></div>
-            <div class="step"><span class="label">Approach</span>
-              <ol class="phases">
-                <li><b>Data.</b> Cleaned 12+ years of daily NSE data for 3,200+ stocks, fixing split and demerger gaps, and built a point-in-time universe of the 500 most liquid stocks on each date.</li>
-                <li><b>Features.</b> Engineered 19 features covering momentum, trend, volatility, beta, volume, delivery % and market regime.</li>
-                <li><b>Model.</b> Trained Ridge and LightGBM models walk-forward, retrained every 6 months, and compared them with four rule-based strategies and the Nifty 50 after 25 bp per side costs.</li>
-                <li><b>Guardrails.</b> Wrote tests that corrupt future prices to prove no look-ahead, then ran a 32-configuration sweep and a weekly automated refresh on GitHub Actions.</li>
-              </ol>
-            </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Python</span><span>Pandas · NumPy</span><span>scikit-learn</span><span>LightGBM</span><span>pytest</span><span>GitHub Actions</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">1.19<small> Sharpe</small></span><p>for the ML model after costs, with the smallest drawdown of any equity strategy tested, including the Nifty 50. Educational research, not investment advice.</p></div>
-          </div>
-        </div>
-      </article>
-      <article class="proj fade-rise" data-link="https://aksusarla.github.io/timepass" data-k="product">
-        <div class="pid"><b>P-10</b><span class="kind">Product</span></div>
-        <div class="pbody">
-          <div class="phead"><h3>Timepass: Movie Games for Indian Get-Togethers</h3><span class="status">Beta</span></div>
-          <div class="steps">
-            <div class="step"><span class="label">Problem</span><p>Family dinners, parties and long car rides in India often go quiet. Most party games need an app, a login or a deck of cards, and few are built around the films people here actually watch.</p></div>
-            <div class="step"><span class="label">Approach</span>
-              <ol class="phases">
-                <li><b>Spec.</b> Wrote the product spec first: who it is for, which games, how scoring works and what ships in each version.</li>
-                <li><b>Build.</b> Built it solo with AI as a web app. No install or login, and one phone runs the game for the whole room.</li>
-                <li><b>Games.</b> Shipped Movie Guess (a 4-clue ladder with teams, timer and scoring) and Imposter Movie (pass-and-play), in Telugu and Tamil.</li>
-                <li><b>Next.</b> Building online rooms so everyone can play from their own phone, plus a third game.</li>
-              </ol>
-            </div>
-            <div class="step"><span class="label">Tools Used</span><div class="stack"><span>Next.js</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Claude</span><span>GitHub</span></div></div>
-            <div class="step impact"><span class="label">Impact</span><span class="big">2<small> games</small></span><p>live in public beta, built end to end on my own: spec, design, build and release.</p></div>
-          </div>
-        </div>
-      </article>
     </div>
   </section>
 
@@ -694,10 +759,10 @@ body{transition:background-color .4s,color .4s}
     </div>
     <p class="manifesto reveal">Before I build anything, I understand how the work truly runs: the rules behind it, the people inside it and the points where it breaks. Only then do I design the fix.</p>
     <div class="think">
-      <div class="rule"><span class="num">01</span><h4>Leave it better than I found it.</h4><p>Every piece of work should leave the business, and the people it touches, better off. I put a number on what changed, not just on what was delivered.</p><p class="proof">Term sheets went from days to under 3 minutes · P-01</p></div>
-      <div class="rule"><span class="num">02</span><h4>Automate the second time.</h4><p>If a task repeats, it deserves a system. Freeing people from routine work moves their time to the decisions that need them.</p><p class="proof">Apps Script term sheets, AI-drafted MoUs · P-01, P-04</p></div>
-      <div class="rule"><span class="num">03</span><h4>Data first, then judgement.</h4><p>Trends show what happened. Judgement on what they mean shows what to do next. I bring both to every call I make.</p><p class="proof">1M+ scenarios distilled into one negotiating range per deal · P-02</p></div>
-      <div class="rule"><span class="num">04</span><h4>Learn fast, build with AI.</h4><p>AI can make almost every workstream faster and better. I am learning to use it well: clear intent, the right tools, firm guardrails and a human check.</p><p class="proof">AI prospecting, MoUs and follow-ups for 50+ sponsors · P-04</p></div>
+      <div class="rule"><span class="num">01</span><h4>Leave it better than I found it.</h4><p>Every piece of work should leave the business, and the people it touches, better off. I put a number on what changed, not just on what was delivered.</p><p class="proof">Term sheets went from days to under a minute · P-02</p></div>
+      <div class="rule"><span class="num">02</span><h4>Automate the second time.</h4><p>If a task repeats, it deserves a system. Freeing people from routine work moves their time to the decisions that need them.</p><p class="proof">Apps Script term sheets, AI-drafted MoUs · P-02, P-07</p></div>
+      <div class="rule"><span class="num">03</span><h4>Data first, then judgement.</h4><p>Trends show what happened. Judgement on what they mean shows what to do next. I bring both to every call I make.</p><p class="proof">1M+ scenarios distilled into one negotiating range per deal · P-10</p></div>
+      <div class="rule"><span class="num">04</span><h4>Learn fast, build with AI.</h4><p>AI can make almost every workstream faster and better. I am learning to use it well: clear intent, the right tools, firm guardrails and a human check.</p><p class="proof">AI-drafted MoUs and follow-ups for 50+ sponsors · P-07</p></div>
       <div class="rule"><span class="num">05</span><h4>Own the outcome.</h4><p>I take responsibility for results, not tasks, and I step in where nobody owns the problem.</p><p class="proof">Took over fest sponsorship and raised ₹81L+ · StuCCAn</p></div>
       <div class="rule"><span class="num">06</span><h4>People make the work.</h4><p>Strong results come from people who are well in body and mind, and from leadership that builds a culture worth belonging to.</p><p class="proof">Led and trained a 30-member sponsorship team · StuCCAn</p></div>
     </div>
@@ -740,13 +805,14 @@ body{transition:background-color .4s,color .4s}
       <div>
         <h2 class="reveal">Looking for my first full-time opportunity.</h2>
         <div class="copyrow">
-          <span class="email"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>aksusarla@gmail.com</span></span>
-          <span class="email"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>+91 99457 55897</span></span>
+          <a class="email" href="mailto:aksusarla@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>aksusarla@gmail.com</span></a>
+          <a class="email" href="tel:+919945755897"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>+91 99457 55897</span></a>
+          <a class="email" href="https://github.com/aksusarla" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>github.com/aksusarla</span></a>
         </div>
         <div class="facts">
           <span>Roles <b>Product Analyst · Business Analyst · Product Management</b></span>
         </div>
-        <a class="btn dl" href="resume.pdf" download="AbhilashSusarla04Nov2026.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Resume</a>
+        <a class="btn dl" href="resume.pdf" download="AbhilashSusarla25Dec2026.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Resume</a>
       </div>
     </div>
     <footer>
@@ -820,10 +886,10 @@ body{transition:background-color .4s,color .4s}
     var teaser=document.createElement('span');teaser.className='teaser';teaser.innerHTML=big.innerHTML;
     var status=head.querySelector('.status');head.insertBefore(teaser,status);
     var link=pr.getAttribute('data-link');
-    var a=document.createElement('a');a.className='view';a.innerHTML=arrow;
-    if(link){a.href=link;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','View project');a.title='View project';}
-    else{a.setAttribute('aria-disabled','true');a.setAttribute('aria-label','Project link coming soon');a.title='Link coming soon';a.setAttribute('role','link');}
-    a.addEventListener('click',function(e){e.stopPropagation();if(!link)e.preventDefault();});
+    var a=document.createElement(link?'a':'span');a.className='view';
+    if(link){a.innerHTML=arrow;a.href=link;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','View project');a.title='View project';}
+    else{a.classList.add('none');a.setAttribute('aria-hidden','true');}
+    a.addEventListener('click',function(e){e.stopPropagation();});
     head.appendChild(a);
     var title=head.querySelector('h3').textContent;
     var btn=document.createElement('button');btn.type='button';btn.className='toggle';head.appendChild(btn);
@@ -851,7 +917,7 @@ body{transition:background-color .4s,color .4s}
       btn.setAttribute('aria-label',(c?'Expand ':'Collapse ')+title);
       body.inert=c;
     }
-    setState(sec.id!=='contact');
+    setState(['work','projects','contact'].indexOf(sec.id)<0);
     head.addEventListener('click',function(){
       setState(!sec.classList.contains('collapsed'));
       setTimeout(onScroll,520);
